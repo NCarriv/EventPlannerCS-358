@@ -13,7 +13,7 @@ public:
     void searchEventName(string eventName);
     void compareEventID(Event a, Event b);
 
-    void searchEventDate(string eventDate);
+    void filterEventDate(string eventDate);
 
     void filterEventTag(string eventTag);
     void resetID(vector<Event> usedList);

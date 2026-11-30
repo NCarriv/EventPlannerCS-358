@@ -81,6 +81,24 @@ void EventTracker::resetID(vector<Event> usedList){
     }
 }
 
+void EventTracker::filterEventDate(string eventDate) {
+
+    vector<Event> temp;
+
+    for (Event event : eventList) {
+
+        if (event.getDate().compare(eventDate) == 0) {
+
+            temp.push_back(event);
+
+        }
+
+    }
+
+    printEvents(temp);
+    
+}
+
 
 void EventTracker::insertEvent(string eventName, string eventTags[5], string eventDescription,
     int eventID, string eventStartTime, string eventDate) {
