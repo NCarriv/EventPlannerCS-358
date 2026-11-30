@@ -55,7 +55,7 @@ void EventTracker::filterEventTag(string eventTag){  //only filters for one tag 
 
     for (Event event : eventList){
         for(int i = 0; i < 5; i++){
-            if (event.getTag(i) == eventTag){
+            if (event.getTag(i).compare(eventTag) == 0){
                 temp.push_back(event);
 
                 //add one to ID for sorting, for future feature
