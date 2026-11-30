@@ -23,8 +23,7 @@ void EventTracker::searchEventName(string eventName){
         }
     }
 
-    //order based on earliest found -- credit: copilot  TODO: make sure there's a test for this
-    sort(temp.begin(), temp.end(), compareEventID);
+
 
     //print temp array
     printEvents(temp);
@@ -34,8 +33,17 @@ void EventTracker::searchEventName(string eventName){
 }
 
 //helper function
-void EventTracker::compareEventID(Event a, Event b){
-    a.getID() < b.getID();
+bool EventTracker::compareEventID(Event a, Event b){
+    bool resultALessThanB;
+    
+
+   if (a.getID() < b.getID()) {
+        resultALessThanB = true;
+    } else {
+        resultALessThanB = false;
+    }
+
+    return resultALessThanB;
 
 }
 
@@ -46,23 +54,15 @@ void EventTracker::filterEventTag(string eventTag){  //only filters for one tag 
     vector<Event> temp; 
 
     for (Event event : eventList){
-        //for each tag, compair
-        for(int i = 0; i < eventList.size(); i++){
-            
-            //itterate through each event's tag list
-            for(int j = 0; j < 5; j++){
-                string tag = event.getTag(j);
+        for(int i = 0; i < 5; i++){
+            if (event.getTag(i) == eventTag){
+                temp.push_back(event);
 
-                if (tag._Equal(eventTag)){
-                    //add to temp array
-                    temp.push_back(event);
-
-                    //add one to ID for sorting, for future feature
-                    event.setID(event.getID() + 1);
-                }
+                //add one to ID for sorting, for future feature
+                event.setID(event.getID() + 1);
+                break;
             }
         }
-
     }
 
     //sort array by how many tags you have, listed in ID -- for future feature, I think
@@ -76,8 +76,8 @@ void EventTracker::filterEventTag(string eventTag){  //only filters for one tag 
 
 //helper function, reset the used IDs for the events
 void EventTracker::resetID(vector<Event> usedList){
-    for (Event event : usedList){
-        event.setID(0000);
+    for (int i = 0; i < usedList.size() && i < eventList.size(); i++){
+        eventList[i].setID(0000);
     }
 }
 
@@ -130,10 +130,10 @@ void EventTracker::printEvents() {
         cout << "Event ID: " << eventList[i].getID() << "\n";
 
         cout << "Event Tags: ";
-        for (int i = 0; i < 5; i++) {
+        for (int j = 0; j < 5; j++) {
             
-            if (eventList[i].getTag(i).empty() == false) {
-                cout << eventList[i].getTag(i) << ", ";
+            if (eventList[i].getTag(j).empty() == false) {
+                cout << eventList[i].getTag(j) << ", ";
             }
             
         }
@@ -154,10 +154,10 @@ void EventTracker::printEvents(vector<Event> outputList) {
         cout << "Event ID: " << outputList[i].getID() << "\n";
 
         cout << "Event Tags: ";
-        for (int i = 0; i < 5; i++) {
+        for (int j = 0; j < 5; j++) {
             
-            if (outputList[i].getTag(i).empty() == false) {
-                cout << outputList[i].getTag(i) << ", ";
+            if (outputList[i].getTag(j).empty() == false) {
+                cout << outputList[i].getTag(j) << ", ";
             }
             
         }

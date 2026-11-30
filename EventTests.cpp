@@ -95,32 +95,115 @@ TEST(EventTest, HandlesSetters) {
 
 
 /*
-THIS BLOCK IS RESERVED FOR THE EVENT TRACKER TESTS
+THIS BLOCK IS RESERVED FOR THE EVENTTRACKER.H AND EVENTTRACKER.CPP TESTS
 */
 
-TEST(EventTrackerTest, HandlesInsertEvent) {
+TEST(EventTest, HandlesInsertEvent) {
     EventTracker tracker;
 
     string name = "Sample Event";
     string tags[5] = {"Tag1", "Tag2", "Tag3", "Tag4", "Tag5"};
     string description = "This is a sample event.";
-    int id = 1001;
+    int id = 1234;
     string startTime = "10:00";
-    string date = "03/03/2024";
+    string date = "01/01/2024";
 
     tracker.insertEvent(name, tags, description, id, startTime, date);
 
-    // Assuming we have a method to get the event list for testing purposes
-    vector<Event> events = tracker.getEventList(); // You may need to implement this getter in EventTracker
-
+    vector<Event> events = tracker.getEvents();
     ASSERT_EQ(events.size(), 1);
-    EXPECT_EQ(events[0].getName(), name);
-    EXPECT_EQ(events[0].getDescription(), description);
-    EXPECT_EQ(events[0].getID(), id);
-    EXPECT_EQ(events[0].getStartTime(), startTime);
-    EXPECT_EQ(events[0].getDate(), date);
+
+    Event insertedEvent = events[0];
+    EXPECT_EQ(insertedEvent.getName(), name);
+    EXPECT_EQ(insertedEvent.getDescription(), description);
+    EXPECT_EQ(insertedEvent.getID(), id);
+    EXPECT_EQ(insertedEvent.getStartTime(), startTime);
+    EXPECT_EQ(insertedEvent.getDate(), date);
 
     for (int i = 0; i < 5; i++) {
-        EXPECT_EQ(events[0].getTag(i), tags[i]);
+        EXPECT_EQ(insertedEvent.getTag(i), tags[i]);
     }
+}
+
+TEST(EventTest, HandlesResetID) {
+    EventTracker tracker;
+
+    string name = "Sample Event";
+    string tags[5] = {"Tag1", "Tag2", "Tag3", "Tag4", "Tag5"};
+    string description = "This is a sample event.";
+    int id = 1234;
+    string startTime = "10:00";
+    string date = "01/01/2024";
+
+    tracker.insertEvent(name, tags, description, id, startTime, date);
+
+    vector<Event> events = tracker.getEvents();
+    ASSERT_EQ(events.size(), 1);
+
+    Event insertedEvent = events[0];
+
+    EXPECT_EQ(insertedEvent.getID(), id);
+
+    // Reset the ID of the event
+    tracker.resetID(tracker.getEvents());
+   
+    // Check if the ID has been reset to 0000
+    EXPECT_EQ(tracker.getEvents()[0].getID(), 0000);
+}
+
+TEST(EventTest, HandlesSearchEventName) {
+    EventTracker tracker;
+
+    string name1 = "Event One";
+    string tags1[5] = {"Tag1", "Tag2", "Tag3", "Tag4", "Tag5"};
+    string description1 = "This is the first event.";
+    int id1 = 1234;
+    string startTime1 = "10:00";
+    string date1 = "01/01/2024";
+
+    tracker.insertEvent(name1, tags1, description1, id1, startTime1, date1);
+
+    string name2 = "Event Two";
+    string tags2[5] = {"TagA", "TagB", "TagC", "TagD", "TagE"};
+    string description2 = "This is the second event.";
+    int id2 = 5678;
+    string startTime2 = "14:00";
+    string date2 = "02/02/2024";
+
+    tracker.insertEvent(name2, tags2, description2, id2, startTime2, date2);
+
+    // Search for the first event by name
+    testing::internal::CaptureStdout();
+    tracker.searchEventName("Event One");
+    std::string output = testing::internal::GetCapturedStdout();
+
+    EXPECT_NE(output.find("Event Name: Event One"), std::string::npos);
+    EXPECT_NE(output.find("Event Description: This is the first event."), std::string::npos);
+}
+
+TEST(EventTrackerTest, PrintsSingleEventAndItsTags) {
+    EventTracker tracker;
+    string tags[5] = {"Tag1", "Tag2", "Tag3", "Tag4", "Tag5"};
+    tracker.insertEvent("One Event", tags, "Description", 1, "10:00", "01/01/2024");
+
+    testing::internal::CaptureStdout();
+    tracker.printEvents();
+    const string output = testing::internal::GetCapturedStdout();
+
+    EXPECT_NE(output.find("Tag5"), string::npos);
+}
+
+TEST(EventTrackerTest, FiltersEventOnlyOnceForDuplicateTags) {
+    EventTracker tracker;
+    string tags[5] = {"Music", "Music", "", "", ""};
+    tracker.insertEvent("Concert", tags, "Description", 1, "10:00", "01/01/2024");
+
+    testing::internal::CaptureStdout();
+    tracker.filterEventTag("Music");
+    const string output = testing::internal::GetCapturedStdout();
+
+    const size_t firstOccurrence = output.find("Event Name: Concert");
+    ASSERT_NE(firstOccurrence, string::npos);
+    EXPECT_EQ(output.find("Event Name: Concert", firstOccurrence + 1), string::npos);
+    EXPECT_EQ(tracker.getEvents().size(), 1);
 }

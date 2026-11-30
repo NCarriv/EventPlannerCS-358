@@ -20,6 +20,11 @@ BUILD_GMOCK:BOOL=ON
 //Path to a program.
 CMAKE_AR:FILEPATH=C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe
 
+//Build type for single-configuration generators (Makefile Generators,
+// Ninja, etc.). Typical values: Debug, Release, RelWithDebInfo,
+// MinSizeRel; custom build types may also be defined.
+CMAKE_BUILD_TYPE:STRING=Debug
+
 //Semicolon separated list of supported configuration types, only
 // supports Debug, Release, MinSizeRel, and RelWithDebInfo, anything
 // else will be ignored.
@@ -121,7 +126,7 @@ CMAKE_INSTALL_MANDIR:PATH=
 CMAKE_INSTALL_OLDINCLUDEDIR:PATH=/usr/include
 
 //Install path prefix, prepended onto install directories.
-CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/Event
+CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/EventPlannerCS-358
 
 //Run-time variable data (LOCALSTATEDIR/run)
 CMAKE_INSTALL_RUNSTATEDIR:PATH=
@@ -177,16 +182,16 @@ CMAKE_PROJECT_NAME:STATIC=EventPlannerCS-358
 CMAKE_PROJECT_SPDX_LICENSE:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_VERSION:STATIC=1.12.1
+CMAKE_PROJECT_VERSION:STATIC=1.14.0
 
 //Value Computed by CMake
 CMAKE_PROJECT_VERSION_MAJOR:STATIC=1
 
 //Value Computed by CMake
-CMAKE_PROJECT_VERSION_MINOR:STATIC=12
+CMAKE_PROJECT_VERSION_MINOR:STATIC=14
 
 //Value Computed by CMake
-CMAKE_PROJECT_VERSION_PATCH:STATIC=1
+CMAKE_PROJECT_VERSION_PATCH:STATIC=0
 
 //Value Computed by CMake
 CMAKE_PROJECT_VERSION_TWEAK:STATIC=
@@ -270,24 +275,6 @@ EventPlannerCS-358_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 EventPlannerCS-358_SOURCE_DIR:STATIC=C:/Users/baumannr5054/EventPlannerCS-358
-
-//Value Computed by CMake
-EventPlannserCS-358_BINARY_DIR:STATIC=C:/Users/baumannr5054/EventPlannerCS-358/build
-
-//Value Computed by CMake
-EventPlannserCS-358_IS_TOP_LEVEL:STATIC=ON
-
-//Value Computed by CMake
-EventPlannserCS-358_SOURCE_DIR:STATIC=C:/Users/baumannr5054/EventPlannerCS-358
-
-//Value Computed by CMake
-Event_BINARY_DIR:STATIC=C:/Users/baumannr5054/EventPlannerCS-358/build
-
-//Value Computed by CMake
-Event_IS_TOP_LEVEL:STATIC=ON
-
-//Value Computed by CMake
-Event_SOURCE_DIR:STATIC=C:/Users/baumannr5054/EventPlannerCS-358
 
 //Directory under which to collect all populated content
 FETCHCONTENT_BASE_DIR:PATH=C:/Users/baumannr5054/EventPlannerCS-358/build/_deps
@@ -544,7 +531,7 @@ CMAKE_WARN_DEPRECATED:INTERNAL=ON
 //Details about finding Threads
 FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
 //CMAKE_INSTALL_PREFIX during last run
-_GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=C:/Program Files (x86)/Event
+_GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=C:/Program Files (x86)/EventPlannerCS-358
 //Compiler reason failure
 _Python3_Compiler_REASON_FAILURE:INTERNAL=
 //Development reason failure
@@ -555,16 +542,6 @@ _Python3_EXECUTABLE:INTERNAL=_Python3_EXECUTABLE-NOTFOUND
 _Python3_Interpreter_REASON_FAILURE:INTERNAL=
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=
-//Compiler reason failure
-_Python_Compiler_REASON_FAILURE:INTERNAL=
-//Development reason failure
-_Python_Development_REASON_FAILURE:INTERNAL=
-//Path to a program.
-_Python_EXECUTABLE:INTERNAL=_Python_EXECUTABLE-NOTFOUND
-//Interpreter reason failure
-_Python_Interpreter_REASON_FAILURE:INTERNAL=
-//NumPy reason failure
-_Python_NumPy_REASON_FAILURE:INTERNAL=
 cmake_package_name:INTERNAL=GTest
 generated_dir:INTERNAL=C:/Users/baumannr5054/EventPlannerCS-358/build/_deps/googletest-build/googletest/generated
 //ADVANCED property for variable: gmock_build_tests

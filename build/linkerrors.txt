@@ -1,0 +1,11 @@
+================================================================================
+Linker Errors
+Generated: 2026-11-26T16:24:34.565Z
+Total Errors: 2
+================================================================================
+
+[LNK2019] (MSVC)
+unresolved external symbol "public: void __cdecl EventTracker::insertEvent(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > * const,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,int,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (?insertEvent@EventTracker@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAV23@0H00@Z) referenced in function "private: virtual void __cdecl EventTest_HandlesInsertEvent_Test::TestBody(void)" (?TestBody@EventTest_HandlesInsertEvent_Test@@EEAAXXZ) [C:\Users\baumannr5054\EventPlannerCS-358\build\unit_tests.vcxproj]
+
+[LNK1120] (MSVC)
+1 unresolved externals [C:\Users\baumannr5054\EventPlannerCS-358\build\unit_tests.vcxproj]
