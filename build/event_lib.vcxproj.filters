@@ -4,6 +4,9 @@
     <ClCompile Include="C:\Users\baumannr5054\EventPlannerCS-358\Event.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\baumannr5054\EventPlannerCS-358\EventTracker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="C:\Users\baumannr5054\EventPlannerCS-358\CMakeLists.txt" />

@@ -1,5 +1,5 @@
-libdir=C:/Program Files (x86)/Event/lib
-includedir=C:/Program Files (x86)/Event/include
+libdir=C:/Program Files (x86)/EventPlannerCS-358/lib
+includedir=C:/Program Files (x86)/EventPlannerCS-358/include
 
 Name: gtest
 Description: GoogleTest (without main() function)

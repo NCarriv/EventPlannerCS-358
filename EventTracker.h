@@ -1,3 +1,5 @@
+#pragma once
+#include <string>
 #include <vector>
 #include <iostream>
 #include "Event.h"
@@ -11,7 +13,7 @@ private:
 public:
 
     void searchEventName(string eventName);
-    void compareEventID(Event a, Event b);
+    bool compareEventID(Event a, Event b);
 
     void searchEventDate(string eventDate);
 
@@ -23,5 +25,9 @@ public:
     void printEvents();
 
     void printEvents(vector<Event> outputList); //for printing results
+
+    vector<Event> getEvents() {
+        return eventList;
+    }
 
 };

@@ -18,7 +18,7 @@ set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
 FetchContent_MakeAvailable(googletest)
 
 # Library source files
-add_library(event_lib Event.cpp)
+add_library(event_lib Event.cpp EventTracker.cpp)
 
 target_include_directories(
     event_lib
