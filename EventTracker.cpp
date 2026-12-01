@@ -118,6 +118,10 @@ void EventTracker::insertEvent(string eventName, string eventTags[5], string eve
     eventList.push_back(newEvent);
 }
 
+void EventTracker::insertEvent(Event event) {
+    eventList.push_back(event);
+}
+
 
 void EventTracker::printEvents() {
 
