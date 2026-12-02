@@ -1,0 +1,5 @@
+﻿  Event.cpp
+  EventTracker.cpp
+C:\Users\baumannr5054\source\repos\EventTrackerMainTest\EventTrackerMainTest\EventTracker.cpp(19,34): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  Generating Code...
+  EventTrackerMainTest.vcxproj -> C:\Users\baumannr5054\source\repos\EventTrackerMainTest\x64\Debug\EventTrackerMainTest.exe

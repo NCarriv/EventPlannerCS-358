@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB217F9C-894A-4A03-A88C-548C87C5DD4F}|EventTrackerMainTest\\EventTrackerMainTest.vcxproj|C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\EventTracker.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AB217F9C-894A-4A03-A88C-548C87C5DD4F}|EventTrackerMainTest\\EventTrackerMainTest.vcxproj|solutionrelative:EventTrackerMainTest\\EventTracker.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB217F9C-894A-4A03-A88C-548C87C5DD4F}|EventTrackerMainTest\\EventTrackerMainTest.vcxproj|C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\Event.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AB217F9C-894A-4A03-A88C-548C87C5DD4F}|EventTrackerMainTest\\EventTrackerMainTest.vcxproj|solutionrelative:EventTrackerMainTest\\Event.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB217F9C-894A-4A03-A88C-548C87C5DD4F}|EventTrackerMainTest\\EventTrackerMainTest.vcxproj|C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\EventTrackerMainTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AB217F9C-894A-4A03-A88C-548C87C5DD4F}|EventTrackerMainTest\\EventTrackerMainTest.vcxproj|solutionrelative:EventTrackerMainTest\\EventTrackerMainTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventTracker.cpp",
+              "DocumentMoniker": "C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\EventTracker.cpp",
+              "RelativeDocumentMoniker": "EventTrackerMainTest\\EventTracker.cpp",
+              "ToolTip": "C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\EventTracker.cpp",
+              "RelativeToolTip": "EventTrackerMainTest\\EventTracker.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T17:33:21.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Event.cpp",
+              "DocumentMoniker": "C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\Event.cpp",
+              "RelativeDocumentMoniker": "EventTrackerMainTest\\Event.cpp",
+              "ToolTip": "C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\Event.cpp",
+              "RelativeToolTip": "EventTrackerMainTest\\Event.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T17:33:10.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventTrackerMainTest.cpp",
+              "DocumentMoniker": "C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\EventTrackerMainTest.cpp",
+              "RelativeDocumentMoniker": "EventTrackerMainTest\\EventTrackerMainTest.cpp",
+              "ToolTip": "C:\\Users\\baumannr5054\\source\\repos\\EventTrackerMainTest\\EventTrackerMainTest\\EventTrackerMainTest.cpp",
+              "RelativeToolTip": "EventTrackerMainTest\\EventTrackerMainTest.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T17:25:05.716Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
