@@ -21,6 +21,7 @@ public:
     void resetID(vector<Event> usedList);
     
     void insertEvent(string eventName, string eventTags[5], string eventDescription, int eventID, string eventStartTime, string eventDate);
+    void insertEvent(Event event);
 
     void printEvents();
 
