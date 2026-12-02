@@ -1,5 +1,7 @@
 ﻿  Event.cpp
   EventTracker.cpp
-C:\Users\baumannr5054\source\repos\EventTrackerMainTest\EventTrackerMainTest\EventTracker.cpp(19,34): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\baumannr5054\EventPlannerCS-358\EventTrackerMainTest\EventTrackerMainTest\EventTracker.cpp(19,34): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  EventTrackerMainTest.cpp
   Generating Code...
-  EventTrackerMainTest.vcxproj -> C:\Users\baumannr5054\source\repos\EventTrackerMainTest\x64\Debug\EventTrackerMainTest.exe
+  LINK : C:\Users\baumannr5054\EventPlannerCS-358\EventTrackerMainTest\x64\Debug\EventTrackerMainTest.exe not found or not built by the last incremental link; performing full link
+  EventTrackerMainTest.vcxproj -> C:\Users\baumannr5054\EventPlannerCS-358\EventTrackerMainTest\x64\Debug\EventTrackerMainTest.exe
