@@ -207,3 +207,59 @@ TEST(EventTrackerTest, FiltersEventOnlyOnceForDuplicateTags) {
     EXPECT_EQ(output.find("Event Name: Concert", firstOccurrence + 1), string::npos);
     EXPECT_EQ(tracker.getEvents().size(), 1);
 }
+
+TEST(EventTrackerTest, FiltersEventByDate) {
+    EventTracker tracker;
+    string tags[5] = {"Tag1", "Tag2", "Tag3", "Tag4", "Tag5"};
+    tracker.insertEvent("Event1", tags, "Description1", 1, "10:00", "01/01/2024");
+    tracker.insertEvent("Event2", tags, "Description2", 2, "11:00", "02/02/2024");
+
+    testing::internal::CaptureStdout();
+    tracker.filterEventDate("01/01/2024");
+    const string output = testing::internal::GetCapturedStdout();
+
+    EXPECT_NE(output.find("Event Name: Event1"), string::npos);
+    EXPECT_EQ(output.find("Event Name: Event2"), string::npos);
+}
+
+TEST(EventTrackerTest, FiltersEventByTag) {
+    EventTracker tracker;
+    string tags1[5] = {"Music", "Fun", "", "", ""};
+    string tags2[5] = {"Art", "Culture", "", "", ""};
+    tracker.insertEvent("Concert", tags1, "Description1", 1, "10:00", "01/01/2024");
+    tracker.insertEvent("Exhibition", tags2, "Description2", 2, "11:00", "02/02/2024");
+
+    testing::internal::CaptureStdout();
+    tracker.filterEventTag("Music");
+    const string output = testing::internal::GetCapturedStdout();
+
+    EXPECT_NE(output.find("Event Name: Concert"), string::npos);
+    EXPECT_EQ(output.find("Event Name: Exhibition"), string::npos);
+}
+
+TEST(EventTrackerTest, ComparesEventID) {
+    EventTracker tracker;
+    string tags[5] = {"Tag1", "Tag2", "Tag3", "Tag4", "Tag5"};
+    Event event1("Event1", tags, "Description1", 1, "10:00", "01/01/2024");
+    Event event2("Event2", tags, "Description2", 2, "11:00", "02/02/2024");
+
+    EXPECT_TRUE(tracker.compareEventID(event1, event2));
+    EXPECT_FALSE(tracker.compareEventID(event2, event1));
+}
+
+TEST(EventTrackerTest, ResetsEventIDs) {
+    EventTracker tracker;
+    string tags[5] = {"Tag1", "Tag2", "Tag3", "Tag4", "Tag5"};
+    tracker.insertEvent("Event1", tags, "Description1", 1, "10:00", "01/01/2024");
+    tracker.insertEvent("Event2", tags, "Description2", 2, "11:00", "02/02/2024");
+
+    vector<Event> events = tracker.getEvents();
+    EXPECT_EQ(events[0].getID(), 1);
+    EXPECT_EQ(events[1].getID(), 2);
+
+    tracker.resetID(events);
+
+    events = tracker.getEvents();
+    EXPECT_EQ(events[0].getID(), 0000);
+    EXPECT_EQ(events[1].getID(), 0000);
+}

@@ -34,13 +34,10 @@ void EventTracker::searchEventName(string eventName){
 
 //helper function
 bool EventTracker::compareEventID(Event a, Event b){
-    bool resultALessThanB;
+    bool resultALessThanB = false;
     
-
-   if (a.getID() < b.getID()) {
+    if (a.getID() < b.getID()){
         resultALessThanB = true;
-    } else {
-        resultALessThanB = false;
     }
 
     return resultALessThanB;
