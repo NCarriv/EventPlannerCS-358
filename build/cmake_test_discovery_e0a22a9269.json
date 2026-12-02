@@ -1,5 +1,5 @@
 {
-  "tests": 8,
+  "tests": 12,
   "name": "AllTests",
   "testsuites": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "name": "EventTrackerTest",
-      "tests": 2,
+      "tests": 6,
       "testsuite": [
         {
           "name": "PrintsSingleEventAndItsTags",
@@ -51,6 +51,26 @@
           "name": "FiltersEventOnlyOnceForDuplicateTags",
           "file": "C:\\Users\\baumannr5054\\EventPlannerCS-358\\EventTests.cpp",
           "line": 196
+        },
+        {
+          "name": "FiltersEventByDate",
+          "file": "C:\\Users\\baumannr5054\\EventPlannerCS-358\\EventTests.cpp",
+          "line": 211
+        },
+        {
+          "name": "FiltersEventByTag",
+          "file": "C:\\Users\\baumannr5054\\EventPlannerCS-358\\EventTests.cpp",
+          "line": 225
+        },
+        {
+          "name": "ComparesEventID",
+          "file": "C:\\Users\\baumannr5054\\EventPlannerCS-358\\EventTests.cpp",
+          "line": 240
+        },
+        {
+          "name": "ResetsEventIDs",
+          "file": "C:\\Users\\baumannr5054\\EventPlannerCS-358\\EventTests.cpp",
+          "line": 250
         }
       ]
     }
